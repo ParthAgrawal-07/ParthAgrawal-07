@@ -73,10 +73,10 @@ Online voting for student elections: one vote per person enforced in the databas
 </td>
 <td width="50%" valign="top">
 
-**Career Path Pro** · ML, in progress<br>
-Predicts placement chances from academic and skills data for 10,000 students across 100 colleges, comparing model families on an imbalanced dataset.<br>
-<sub>Python · pandas · scikit-learn · seaborn</sub><br>
-<sub>🔒 Private while the project is in progress.</sub>
+**[Career Path Pro](https://huggingface.co/spaces/Parth2904/career-path-pro)** · ML, live<br>
+Estimates a student's chance of campus placement and suggests the smallest changes that would reach the decision line. Logistic regression, picked from 12 algorithms (test PR-AUC 0.823), running in the browser.<br>
+<sub>Python · scikit-learn · pandas · JavaScript</sub><br>
+<sub>[Live demo](https://huggingface.co/spaces/Parth2904/career-path-pro) · 🔒 code private for now</sub>
 
 </td>
 </tr>
