@@ -113,14 +113,14 @@ Predicts placement chances from academic and skills data for 10,000 students acr
 ### 📊 GitHub Activity
 
 <p align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ParthAgrawal-07&bg_color=00000000&color=93a19d&title_color=74d0c0&line=74d0c0&point=e3a857&area=true&area_color=74d0c0&hide_border=true&custom_title=Contributions%20in%20the%20last%2031%20days" alt="Contribution activity over the last 31 days">
-</p>
-
-<p align="center">
 <img src="https://ghchart.rshah.org/74d0c0/ParthAgrawal-07" width="100%" alt="Contribution calendar for the past year">
 </p>
 
 <p align="center">
-<img height="165" src="https://streak-stats.demolab.com?user=ParthAgrawal-07&theme=transparent&hide_border=true&ring=74D0C0&fire=E3A857&currStreakLabel=74D0C0&sideLabels=93A19D&dates=93A19D&stroke=93A19D33" alt="Contribution streak">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParthAgrawal-07&layout=compact&theme=transparent&hide_border=true&title_color=74d0c0&text_color=93a19d" alt="Most used languages">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ParthAgrawal-07&show_icons=true&count_private=true&hide=stars&show=prs_merged&theme=transparent&hide_border=true&title_color=74d0c0&icon_color=e3a857&text_color=93a19d" alt="Commits, pull requests and issues">
+<img height="170" src="https://streak-stats.demolab.com?user=ParthAgrawal-07&theme=transparent&hide_border=true&ring=74D0C0&fire=E3A857&currStreakLabel=74D0C0&sideNums=74D0C0&sideLabels=93A19D&dates=93A19D&stroke=93A19D33" alt="Contribution streak">
+</p>
+
+<p align="center">
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParthAgrawal-07&layout=compact&theme=transparent&hide_border=true&title_color=74d0c0&text_color=93a19d" alt="Most used languages">
 </p>
