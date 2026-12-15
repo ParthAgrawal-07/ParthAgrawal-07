@@ -1,49 +1,126 @@
-## Parth Agrawal
+<div align="center">
 
-Third-year B.Tech ICT student at Dhirubhai Ambani University (formerly DA-IICT), Gandhinagar.
-I mostly build backends: APIs, databases, access control, and the retrieval side of LLM
-applications. Looking for a Summer 2027 internship in backend or AI/ML engineering.
+# Parth Agrawal
 
-[Portfolio](https://parthagrawal-07-github-io.vercel.app) ·
-[Résumé](https://parthagrawal-07-github-io.vercel.app/Parth_Agrawal_Resume.pdf) ·
-[LinkedIn](https://www.linkedin.com/in/parth-agrawal-368869325/) ·
-parthagrawal2904@gmail.com
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=74D0C0&center=true&vCenter=true&width=640&lines=Backend+and+AI%2FML+engineer;B.Tech+ICT+at+Dhirubhai+Ambani+University;Looking+for+a+Summer+2027+internship;650%2B+competitive+programming+problems+solved)](https://parthagrawal-07-github-io.vercel.app/)
 
-### Projects
+[![Portfolio](https://img.shields.io/badge/Portfolio-74D0C0?style=for-the-badge&logo=vercel&logoColor=black)](https://parthagrawal-07-github-io.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parth-agrawal-368869325/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:parthagrawal2904@gmail.com)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/sortshort)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/sortshort/)
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/sortshort)
 
-**[AURA](https://github.com/AURA-Cloud-Web/AURA)**: a RAG assistant that answers questions about
-Dhirubhai Ambani University from its own documents, with citations ([live](https://aura-dau-web.vercel.app)).
-Team project; I built the 12-role access control, the connector to the university's legacy ERP
-portal, and led a security audit. Python, FastAPI, LangGraph, Pinecone, PostgreSQL.
+</div>
 
-**[CohereSpace](https://github.com/ParthAgrawal-07/AI-Requirements-Conflict-Detector)**: a workspace
-that checks every new software requirement against the agreed set for conflicts, duplicates and gaps,
-using embeddings, an LLM and rule checks. Team of ten for IT314; I was backend and integration lead.
-FastAPI, Celery, PostgreSQL with pgvector, React.
+---
 
-**Fault-Tolerant File Distribution**: a TCP file distribution service in C with per-core `epoll`
-loops, `sendfile()` zero-copy and a client that survives injected faults and its own crash without
-re-sending data. Cuts server CPU per GB by 2.4 to 2.9 times against our original course version.
-Private for now (group coursework).
+### About
 
-**[FinFolio](https://github.com/ParthAgrawal-07/Finfolio_Financial_Management_System)**: a wealth
-management platform with an append-only ledger, database-enforced overdraft protection, idempotent
-payments and 80 integration tests on a real database. TypeScript, Express, FastAPI, PostgreSQL, Redis.
+I'm a B.Tech student in Information and Communication Technology at **Dhirubhai Ambani University** (formerly DA-IICT), Gandhinagar, class of 2028. I mostly work on backends: APIs, database design, and the retrieval side of LLM apps. Off the clock I do competitive programming and quant research on WorldQuant BRAIN.
 
-**CivicVote**: online voting for student elections with anonymous ballots (HMAC voter tokens) and
-one vote per person enforced in the database. Being rebuilt as a full-stack web app; private until then.
+**Right now:** looking for a Summer 2027 internship in backend or AI/ML engineering. Résumé and contact details are on my [portfolio](https://parthagrawal-07-github-io.vercel.app/).
 
-**Career Path Pro**: placement prediction from a dataset of 10,000 students. Analysis done; model
-comparison and an app are in progress, private until then.
+---
 
-### Also
+### 🚀 Projects
 
-- Competitive programming as `sortshort`: [Codeforces](https://codeforces.com/profile/sortshort)
-  Pupil (peak 1247), [CodeChef](https://www.codechef.com/users/sortshort) 3 star (peak 1630),
-  [LeetCode](https://leetcode.com/u/sortshort/) peak 1728, 650+ problems solved
-- WorldQuant BRAIN: Gold level, rank 1 at DA-IICT, top 5% globally
-- Core member of the AI Club at DAU
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Languages:** C, C++, Python, SQL, TypeScript ·
-**Backend and data:** FastAPI, Express, PostgreSQL, Redis, Docker ·
-**ML:** scikit-learn, pandas, NumPy, RAG pipelines
+**[AURA](https://aura-dau-web.vercel.app)** · team project, backend<br>
+Campus assistant for DAU that answers from the university's own documents and cites them. I built the 12-role access control (Google sign-in, FastAPI JWT, retrieval filtered by role), the legacy ERP connector, and led a security audit.<br>
+<sub>FastAPI · LangGraph · Pinecone · PostgreSQL · Redis · Next.js</sub><br>
+<sub>[Live](https://aura-dau-web.vercel.app) · [Code v2](https://github.com/AURA-Cloud-Web/AURA) · [Code v1](https://github.com/Aura-DAU/aura)</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[CohereSpace](https://github.com/ParthAgrawal-07/AI-Requirements-Conflict-Detector)** · team of ten, backend lead<br>
+Shared workspace for software requirements that checks every change for conflicts, duplicates and gaps. 0.89 recall on our benchmark; 4,790 backend tests at 99% statement coverage.<br>
+<sub>FastAPI · Celery · PostgreSQL + pgvector · Redis · React · TypeScript</sub><br>
+<sub>[Live demo](https://rcd-demo.indiasouthcentral.cloudapp.azure.com/) · [Code](https://github.com/ParthAgrawal-07/AI-Requirements-Conflict-Detector)</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Fault-Tolerant File Distribution** · C, Linux<br>
+TCP file service where the server injects connection failures and the client recovers, even from its own crash, without re-sending a byte. Per-core epoll and sendfile() cut server CPU per GB by 2.4 to 2.9 times.<br>
+<sub>C · TCP sockets · epoll · ASan/UBSan · GitHub Actions</sub><br>
+<sub>🔒 Private repo (group coursework). Happy to walk through it.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[FinFolio](https://github.com/ParthAgrawal-07/Finfolio_Financial_Management_System)** · full stack<br>
+Wealth management platform with a 22-table PostgreSQL schema, an append-only cash ledger and overdraft checks that hold under concurrent withdrawals. 80 integration tests and a 5-job CI pipeline.<br>
+<sub>TypeScript · Express · FastAPI · PostgreSQL · Redis · React · Docker</sub><br>
+<sub>[Code](https://github.com/ParthAgrawal-07/Finfolio_Financial_Management_System)</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**CivicVote** · being rebuilt<br>
+Online voting for student elections: one vote per person enforced in the database, and ballots that never store who voted.<br>
+<sub>Node.js · Express · Prisma · PostgreSQL · React</sub><br>
+<sub>🔒 Private while the rebuild is in progress.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**Career Path Pro** · ML, in progress<br>
+Predicts placement chances from academic and skills data for 10,000 students across 100 colleges, comparing model families on an imbalanced dataset.<br>
+<sub>Python · pandas · scikit-learn · seaborn</sub><br>
+<sub>🔒 Private while the project is in progress.</sub>
+
+</td>
+</tr>
+</table>
+
+**Smaller things:** [Remote Code Runner](https://github.com/ParthAgrawal-07/RemoteCodeRunner) (C, sandboxed remote execution over TCP) · [CareerPilot AI](https://github.com/ParthAgrawal-07/CareerPilot-AI) (stream guidance chat for students) · [Astram](https://github.com/ParthAgrawal-07/Astram_Final) (cross-college TypeScript build)
+
+---
+
+### 🏆 Competitive Programming
+
+| Platform | Handle | Rating |
+|---|---|---|
+| Codeforces | [sortshort](https://codeforces.com/profile/sortshort) | **Pupil** · peak 1247 |
+| CodeChef | [sortshort](https://www.codechef.com/users/sortshort) | **3★** · peak 1630 |
+| LeetCode | [sortshort](https://leetcode.com/u/sortshort/) | peak 1728 |
+
+**650+** problems solved across the three. Also **WorldQuant BRAIN** Gold level (rank 1 at DA-IICT, top 5% globally, 15+ alphas submitted) and **Flipkart Gridlock Hackathon 2.0** Phase 2.
+
+---
+
+### 🛠️ Tech Stack
+
+<table>
+<tr><td><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=c,cpp,python,ts,js&perline=10" height="36" alt="C, C++, Python, TypeScript, JavaScript"></td></tr>
+<tr><td><b>Backend and data</b></td><td><img src="https://skillicons.dev/icons?i=fastapi,express,nodejs,postgres,redis,sqlite&perline=10" height="36" alt="FastAPI, Express, Node.js, PostgreSQL, Redis, SQLite"></td></tr>
+<tr><td><b>AI and ML</b></td><td><img src="https://skillicons.dev/icons?i=sklearn&perline=10" height="36" alt="scikit-learn"> &nbsp;RAG pipelines · LangGraph · Pinecone · pandas · NumPy</td></tr>
+<tr><td><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&perline=10" height="36" alt="React, Next.js, Tailwind CSS"></td></tr>
+<tr><td><b>Tools</b></td><td><img src="https://skillicons.dev/icons?i=git,githubactions,docker,linux,matlab&perline=10" height="36" alt="Git, GitHub Actions, Docker, Linux, MATLAB"></td></tr>
+</table>
+
+---
+
+### 📊 GitHub Activity
+
+<p align="center">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ParthAgrawal-07&bg_color=00000000&color=93a19d&title_color=74d0c0&line=74d0c0&point=e3a857&area=true&area_color=74d0c0&hide_border=true&custom_title=Contributions%20in%20the%20last%2031%20days" alt="Contribution activity over the last 31 days">
+</p>
+
+<p align="center">
+<img src="https://ghchart.rshah.org/74d0c0/ParthAgrawal-07" width="100%" alt="Contribution calendar for the past year">
+</p>
+
+<p align="center">
+<img height="165" src="https://streak-stats.demolab.com?user=ParthAgrawal-07&theme=transparent&hide_border=true&ring=74D0C0&fire=E3A857&currStreakLabel=74D0C0&sideLabels=93A19D&dates=93A19D&stroke=93A19D33" alt="Contribution streak">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParthAgrawal-07&layout=compact&theme=transparent&hide_border=true&title_color=74d0c0&text_color=93a19d" alt="Most used languages">
+</p>
