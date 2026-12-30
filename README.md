@@ -47,6 +47,24 @@ Shared workspace for software requirements that checks every change for conflict
 <tr>
 <td width="50%" valign="top">
 
+**[IncidentPilot](https://github.com/ParthAgrawal-07/incidentpilot)** · agentic AI, incident response<br>
+Parallel log, metric and code agents, an evidence critic, resumable DAG scheduling and a human-approved fix sandbox. 94.5% top-1 root-cause accuracy in a 79-scenario offline benchmark (simulated telemetry and synthetic claims, not live LLM accuracy).<br>
+<sub>Python · FastAPI · PostgreSQL + pgvector · Redis · MCP · Prometheus · Loki · Docker</sub><br>
+<sub>[Code](https://github.com/ParthAgrawal-07/incidentpilot) · [Results](https://github.com/ParthAgrawal-07/incidentpilot#results)</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[FraudLens](https://github.com/ParthAgrawal-07/fraudlens)** · end-to-end ML engineering<br>
+Payment-fraud scoring with point-in-time features, a distilled INT8 ONNX student, Redis serving, analyst cases and drift monitoring. On the IEEE-CIS validation split, the served model achieved PR-AUC 0.532, 46.8% recall at 1% FPR and 1.25 ms median CPU model inference (not API latency).<br>
+<sub>Python · Polars · LightGBM · PyTorch · ONNX Runtime · FastAPI · Redis</sub><br>
+<sub>[Code](https://github.com/ParthAgrawal-07/fraudlens) · [Live demo (API key for scoring)](https://fraudlens-api-qbh2.onrender.com) · [Results](https://github.com/ParthAgrawal-07/fraudlens#results)</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 **Fault-Tolerant File Distribution** · C, Linux<br>
 TCP file service where the server injects connection failures and the client recovers, even from its own crash, without re-sending a byte. Per-core epoll and sendfile() cut server CPU per GB by 2.4 to 2.9 times.<br>
 <sub>C · TCP sockets · epoll · ASan/UBSan · GitHub Actions</sub><br>
